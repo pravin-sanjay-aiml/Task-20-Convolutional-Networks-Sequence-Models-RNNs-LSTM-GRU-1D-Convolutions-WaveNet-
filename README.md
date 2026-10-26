@@ -1,5 +1,4 @@
 # Task-20-Convolutional-Networks-Sequence-Models-RNNs-LSTM-GRU-1D-Convolutions-WaveNet-
-# Task 20: Convolutional Networks, Sequence Models, RNNs, LSTM/GRU, 1D Convolutions & WaveNet
 
 Eight hands-on TensorFlow/Keras notebooks (Phases 1-8) covering convolutional networks, detection/segmentation, recurrent networks and WaveNet-style sequence models.
 
